@@ -1,0 +1,17 @@
+venv/
+
+*.exe
+
+*.msi
+
+*.zip
+
+*.pdf
+
+*.jpg
+
+*.png
+
+__pycache__/
+
+*.pyc
